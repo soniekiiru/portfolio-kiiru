@@ -1,0 +1,137 @@
+/*Add this new rule for profile photo*/
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #0066cc;
+  transition: all 0.3s ease;
+  filter: brightness(100%);
+ }
+ 
+ .profile-photo:hover {
+   transform: scale(1.05);
+   box-shadow: 0.5px 15px rgba(0, 102, 204, 0.3);
+   filter: brightness(110%);
+   border-color: #004d99;
+   cursor: pointer;
+ }
+ 
+ /* Reset default margins/padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #800000;
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #0e0e0e;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+
+section {
+    background-color: white;
+    margin: 1rem 2rem;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 105, 180, 0.2);
+ }
+    
+    
+h2 {
+    color: #a9d6d1;
+    border-bottom: 2px solid #eecbd9;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+button {
+    background-color: #f4c2c2;
+    color: #6e6e6e;
+    border: none;
+    padding: 0.75rem 1.2rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #ffb6c1;
+}
+
+ul {
+    list-style-position: inside;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+/* Contact Section */
+.contact {
+    background-color:#F5DEB3; /*soft gold*/
+    padding: 3rem 1rem;
+    text-align: center;
+    border-radius: 20px;
+    margin: 3rem auto;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.contact-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #4B0033;
+}
+
+.contact .icon {
+    font-size: 3rem;
+    animation: bounce 1.5s infinite;
+    margin-bottom: 1rem;
+}
+
+.contact-text {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.contact a {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #2f2f2f;
+    text-decoration: none;
+    animation: pulse 2s infinite;
+}
+
+/* Pulse animation for email */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+    100% { transform: scale(1); }
+}
+
+/* Bounce animation for envelope icon */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+
